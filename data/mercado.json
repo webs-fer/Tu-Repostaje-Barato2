@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:28:36.289Z",
+  "updated_at": "2026-11-30T19:01:54.858Z",
   "status": "actualizado",
   "sources": {
     "brent": "FRED DCOILBRENTEU CSV (Brent Europe, USD/barril)",
@@ -15,27 +15,20 @@
     "signal_eur_l_3d": -0.0037
   },
   "eurusd": {
-    "latest_date": "2026-11-27",
-    "latest_rate": 1.0957,
-    "previous_date": "2026-11-19",
-    "previous_rate": 1.0992,
-    "change_7d_pct": -0.32,
-    "signal_eur_l_3d": 0.0005
+    "latest_date": "2026-11-30",
+    "latest_rate": 1.0894,
+    "previous_date": "2026-11-20",
+    "previous_rate": 1.099,
+    "change_7d_pct": -0.87,
+    "signal_eur_l_3d": 0.0013
   },
   "geopolitical": {
-    "level": "alto",
-    "score": 100,
-    "articles_analyzed": 50,
-    "high_risk_matches": 15,
-    "signal_eur_l_3d": 0.009,
-    "query": "(oil OR brent OR crude OR petroleum) (war OR conflict OR sanctions OR opec OR russia OR iran OR \"middle east\" OR supply)",
-    "sample_titles": [
-      "Il Pakistan invia truppe in Arabia Saudita : gli houthi hanno colpito le raffinerie e un grattacielo di Riad",
-      "Fears energy prices could climb  even higher  if Europe sees harsh winter",
-      "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
-      "Fears energy prices could climb  even higher  if Europe sees harsh winter",
-      "Harga Pertalite dan Solar Naik 2027 ? Ini Respons Pemerintah"
-    ]
+    "level": "sin datos",
+    "score": 0,
+    "articles_analyzed": 0,
+    "high_risk_matches": 0,
+    "signal_eur_l_3d": 0,
+    "sample_titles": []
   },
   "formula": "Previsión final = 60% histórico carburantes + 25% Brent + 10% EUR/USD + 5% riesgo geopolítico.",
   "warning": "Estimación orientativa. No es una recomendación financiera ni garantiza precios futuros."
